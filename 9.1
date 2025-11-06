@@ -1,0 +1,41 @@
+import React from "react";
+
+function App() {
+  return (
+    <div style={styles.container}>
+      <h1 style={styles.title}>🚀 React Docker App</h1>
+      <p style={styles.text}>
+        This React app is running inside a Docker container using a multi-stage build!
+      </p>
+      <p style={styles.footer}>
+        Built with <span style={{ color: "tomato" }}>Node.js</span> and served by{" "}
+        <span style={{ color: "skyblue" }}>NGINX</span>.
+      </p>
+    </div>
+  );
+}
+
+const styles = {
+  container: {
+    textAlign: "center",
+    padding: "5rem",
+    fontFamily: "Arial, sans-serif",
+    backgroundColor: "#f8f9fa",
+    minHeight: "100vh",
+  },
+  title: {
+    fontSize: "2.5rem",
+    color: "#007BFF",
+  },
+  text: {
+    fontSize: "1.2rem",
+    color: "#333",
+    margin: "1rem 0",
+  },
+  footer: {
+    fontSize: "1rem",
+    color: "#555",
+  },
+};
+
+export default App;
